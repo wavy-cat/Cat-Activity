@@ -26,9 +26,9 @@
   },
   "dependencies": {
     "@types/listr": "^0.14.10",
-    "commander": "^15.0.0",
+    "commander": "^15.1.0",
     "listr": "^0.14.3",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "zod": "^4.6.7"
   }
 }
